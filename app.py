@@ -77,3 +77,6 @@ if st.sidebar.button("🚀 Predict Package"):
     col1, col2 = st.columns(2)
     col1.metric("Your CGPA", f"{cgpa}")
     col2.metric("Expected Package", f"{predicted_package:.2f} LPA")
+
+
+    
